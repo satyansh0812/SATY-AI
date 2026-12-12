@@ -1,0 +1,35 @@
+# Core Web & API
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
+pydantic-settings>=2.6.0
+python-dotenv>=1.0.1
+python-multipart>=0.0.12
+httpx>=0.27.2
+websockets>=13.0
+
+# System & Windows Automation
+psutil>=6.0.0
+pyautogui>=0.9.54
+pycaw>=20240210
+comtypes>=1.4.8
+pywin32>=306
+
+# Vision, Document Readers & Image Processing
+pillow>=11.0.0
+opencv-python>=4.10.0
+numpy>=2.0.0
+pypdf>=5.0.0
+pymupdf>=1.24.0
+python-docx>=1.1.0
+python-pptx>=1.0.0
+openpyxl>=3.1.0
+
+# Voice (TTS & STT)
+edge-tts>=6.1.12
+pyttsx3>=2.90
+SpeechRecognition>=3.10.4
+
+# Testing
+pytest>=8.3.0
+pytest-asyncio>=0.24.0

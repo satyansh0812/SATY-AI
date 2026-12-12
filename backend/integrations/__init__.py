@@ -1,0 +1,1 @@
+"""SATY Personal Assistant Integrations."""
